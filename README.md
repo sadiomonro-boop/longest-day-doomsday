@@ -17,8 +17,10 @@ The line was picked by a 66-game blind round-robin over 12 fresh
 candidates, judged head-to-head on the exact brief in RULES.txt, using the
 free Google AI Studio model (the brief's Groq key returned HTTP 403 on
 every model, so the judge model was swapped, the brief and scoring kept
-identical). It won with a mean score of 0.7955 and beat the runner-up
-0.90 - 0.10 in their direct game.
+identical). In that local proxy test it scored a mean of 0.7955 and beat
+the runner-up 0.75 - 0.25 in their direct game. The proxy judge is not the
+competition judge, so these numbers describe the local test only, not the
+entry's standing in the real contest.
 
 ## Run it
 
